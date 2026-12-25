@@ -1,0 +1,3 @@
+#!/bin/sh
+# Stands in for ffmpeg: upstream encodes one video per camera after scoring.
+exit 0
