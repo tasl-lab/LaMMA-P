@@ -140,10 +140,10 @@ accepts two contents and `BROKEN`, and a version of `execute_plan.py` with the r
 
 ## How to reproduce
 
-First replication, with the local model of part C (its script `docker/run_llm.sh` is only in this branch):
+First replication, with the local model of part C (`docker/run_llm.sh`), kept under a tag of our fork:
 
 ```bash
-git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/tasl-lab__LaMMA-P.git
+git clone -b osrr-first-replication https://github.com/OpenSourceRoboticsRepos/tasl-lab__LaMMA-P.git
 cd tasl-lab__LaMMA-P
 docker build -t lammap:first .
 docker run --rm --gpus all -e NVIDIA_DRIVER_CAPABILITIES=all --network none lammap:first     # A and B, 65 minutes, exit code 1
